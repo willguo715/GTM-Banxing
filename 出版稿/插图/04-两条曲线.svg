@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 405" width="940" height="405">
+<title>同一批家庭的每周首次采用数与累计采用数</title>
+<rect width="940" height="405" fill="#f3f7fa" rx="16"/>
+<g font-family="Microsoft YaHei, sans-serif" fill="#18354b">
+<text x="42" y="45" font-size="24" font-weight="bold">同一批 50 户家庭，两种观察方式</text>
+<text x="45" y="92" font-size="19">每周首次采用的家庭数</text><text x="510" y="92" font-size="19">截至当周累计采用的家庭数</text>
+<path d="M50 115V310H420M515 115V310H885" stroke="#a3b6c2" fill="none"/>
+<path d="M70 300L122 280 174 230 226 150 278 190 330 240 382 280" fill="none" stroke="#00786f" stroke-width="4"/>
+<path d="M535 306.6L587 296.4 639 269.2 691 214.8 743 174 795 150.2 847 140" stroke="#3858aa" stroke-width="4" fill="none"/>
+<g font-size="17" text-anchor="middle">
+<text x="70 122 174 226 278 330 382" y="340">1234567</text><text x="535 587 639 691 743 795 847" y="340">1234567</text>
+<g fill="#00786f"><text x="70" y="285">1</text><text x="122" y="265">3</text><text x="174" y="215">8</text><text x="226" y="134">16</text><text x="278" y="176">12</text><text x="330" y="225">7</text><text x="382" y="265">3</text></g>
+<g fill="#3858aa"><text x="535" y="290">1</text><text x="587" y="278">4</text><text x="639" y="251">12</text><text x="691" y="197">28</text><text x="743" y="157">40</text><text x="795" y="134">47</text><text x="847" y="124">50</text></g>
+<text x="230" y="377">周次 · 第 4 周新增最多</text><text x="700" y="377">周次 · 累计人数仍在增加</text></g></g></svg>
